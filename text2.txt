@@ -1,0 +1,17 @@
+Part 16: Arrays and .includes()
+const allowedOperators = ["+", "-", "*", "/"];
+
+This is an array containing four strings.
+
+allowedOperators.includes("+"); // true
+allowedOperators.includes("%"); // false
+
+Therefore:
+
+if (allowedOperators.includes(event.key)) {
+  setOperator(event.key);
+}
+
+means:
+
+If the pressed key exists inside the allowed operators array, call setOperator().

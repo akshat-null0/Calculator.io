@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <title>Calculator.io - All-in-One Online Calculator</title>
+    <link
+      rel="shortcut icon"
+      href="./calculator-io-brand-package/favicon.ico"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    
+    <header class="header">
+      
+      <div class="mobile-menu-wrapper">
+        <div class="hamburger-main" id="hamburger-main">
+          <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+            <span class="hamburger">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path
+                  class="line line-top-bottom"
+                  d="M27 10 13 10C10.8 10 9 8.2 9 6 9 3.5 10.8 2 13 2 15.2 2 17 3.8 17 6L17 26C17 28.2 18.8 30 21 30 23.2 30 25 28.2 25 26 25 23.8 23.2 22 21 22L7 22"
+                ></path>
+                <path class="line" d="M7 16 27 16"></path>
+              </svg>
+            </span>
+          </button>
+        </div>
+        <div class="overlay" id="overlay"></div>
+        <nav class="hamburgerNavigation" id="hamburgerNavigation" aria-label="Mobile navigation">
+          <div class="sidebar-header">
+            <div class="sidebar-logo">
+              <img
+                src="./calculator-io-brand-package/calculator-logo-b-white.svg"
+                alt="logo"
+                class="brand-logo-img"
+              />
+              <span>calculator.io</span>
+            </div>
+            <button class="sidebar-close" id="sidebarClose" aria-label="Close menu">&times;</button>
+          </div>
+          <div class="sidebar-links">
+            <a href="#calculators" class="active">Calculators</a>
+            <a href="#math">Math</a>
+            <a href="#finance">Finance</a>
+            <a href="#health">Health</a>
+            <a href="#statistics">Statistics</a>
+            <a href="#timedate">Time & Date</a>
+            <a href="#popular">Popular</a>
+          </div>
+          <div class="sidebar-footer">
+            <p>All-In-One Calculator Suite</p>
+            <span>&copy; Calculator.io</span>
+          </div>
+        </nav>
+      </div>
+
+      
+      <div class="left-div">
+        <div class="logo">
+          <img
+            src="./calculator-io-brand-package/calculator-logo-b-white.svg"
+            alt="logo"
+            class="brand-logo-img"
+          />
+          <span>calculator.io</span>
+        </div>
+        <nav class="navigation" aria-label="Primary navigation">
+          <a href="#calculators" class="active">Calculators</a>
+          <a href="#math">Math</a>
+          <a href="#finance">Finance</a>
+          <a href="#health">Health</a>
+          <a href="#popular">Popular</a>
+        </nav>
+      </div>
+
+    
+      <div class="right-div">
+        <div class="header-action-btn" id="searchBtn" title="Search calculators" aria-label="Search calculators" role="button" tabindex="0">
+          <img src="./search-svgrepo-com.svg" alt="search icon" />
+        </div>
+        <div class="header-action-btn" id="themeToggle" title="Toggle light/dark theme" aria-label="Toggle light or dark theme" role="button" tabindex="0">
+          <img src="./light-svgrepo-com.svg" alt="change theme icon" id="themeIcon" />
+        </div>
+      </div>
+    </header>
+
+   
+    <main>
+      <section class="section-1">
+       
+        <div class="sec-1-leftDiv">
+          <div class="calculator-badge">
+            <span class="badge-count">118 Calculators</span>
+            <a href="#calculators" class="badge-link">
+              See all
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </a>
+          </div>
+
+          <h1>
+            ALL-IN-ONE
+            <span>CALCULATOR</span>
+          </h1>
+
+          <p>
+            We make it easy to understand the important numbers in life. Fast, accurate, and completely free calculators for math, finance, and everyday tasks.
+          </p>
+
+    
+          <div class="search-box">
+            <img src="./search-svgrepo-com.svg" alt="Search" />
+            <input
+              type="search"
+              id="calcSearchInput"
+              placeholder="Search calculators (e.g. scientific, percentage, loan)"
+              aria-label="Search calculators"
+              autocomplete="off"
+            />
+          </div>
+
+        
+          <div class="quick-tags" id="quickTags">
+            <span>Popular:</span>
+            <button type="button" class="tag-chip">Percentage</button>
+            <button type="button" class="tag-chip">Scientific</button>
+            <button type="button" class="tag-chip">Mortgage</button>
+            <button type="button" class="tag-chip">BMI</button>
+            <button type="button" class="tag-chip">Fraction</button>
+          </div>
+        </div>
+
+        
+        <div class="sec-1-rightDiv">
+          <div class="calculator" id="calculator" role="region" aria-label="Interactive Standard Calculator">
+          
+            <div class="display" id="displayScreen" aria-live="polite">
+              <div class="display-history" id="displayHistory"></div>
+              <div class="display-main" id="displayMain">0</div>
+            </div>
+
+           
+            <div class="button-row">
+              <button type="button" class="btn-func" id="clearAll" aria-label="All Clear">AC</button>
+              <button type="button" class="btn-func" id="changeSign" aria-label="Change Sign">±</button>
+              <button type="button" class="btn-func" id="modular" aria-label="Percent">%</button>
+              <button type="button" class="btn-op" id="divide" data-op="/" aria-label="Divide">÷</button>
+            </div>
+
+            
+            <div class="button-row">
+              <button type="button" class="btn-num" id="num7" data-num="7">7</button>
+              <button type="button" class="btn-num" id="num8" data-num="8">8</button>
+              <button type="button" class="btn-num" id="num9" data-num="9">9</button>
+              <button type="button" class="btn-op" id="multiply" data-op="*" aria-label="Multiply">×</button>
+            </div>
+
+           
+            <div class="button-row">
+              <button type="button" class="btn-num" id="num4" data-num="4">4</button>
+              <button type="button" class="btn-num" id="num5" data-num="5">5</button>
+              <button type="button" class="btn-num" id="num6" data-num="6">6</button>
+              <button type="button" class="btn-op" id="minus" data-op="-" aria-label="Subtract">−</button>
+            </div>
+
+            
+            <div class="button-row">
+              <button type="button" class="btn-num" id="num1" data-num="1">1</button>
+              <button type="button" class="btn-num" id="num2" data-num="2">2</button>
+              <button type="button" class="btn-num" id="num3" data-num="3">3</button>
+              <button type="button" class="btn-op" id="plus" data-op="+" aria-label="Add">+</button>
+            </div>
+
+            
+            <div class="button-row last-row">
+              <button type="button" class="btn-num zero-button" id="num0" data-num="0">0</button>
+              <button type="button" class="btn-num" id="dot" aria-label="Decimal point">.</button>
+              <button type="button" class="equal-button" id="result" aria-label="Equals">=</button>
+            </div>
+
+            
+            <div class="calculator-footer">
+              Looking for scientific functions? <a href="#scientific">Use the Scientific Calculator.</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+  
+    <script src="./script.js"></script>
+  </body>
+</html>

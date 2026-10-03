@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Calculator platform logo in white</title>
+  <desc id="desc">An angular letter C paired with an equals sign.</desc>
+  <g fill="none" stroke="#FFFFFF" stroke-width="88" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M360 112H192L112 192V320L192 400H360"/>
+  </g>
+  <g fill="#FFFFFF">
+    <rect x="292" y="218" width="112" height="32" rx="16"/>
+    <rect x="292" y="274" width="112" height="32" rx="16"/>
+  </g>
+</svg>
